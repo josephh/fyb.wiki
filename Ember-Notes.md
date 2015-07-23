@@ -9,3 +9,20 @@ Ember CLI uses esperanto which allows us to use the module definition syntax of 
 1. Start a new application: `ember new myapp`
 2. Create a controller (_wired up_ by a route): `ember generate controller mycontroller`.  This will create unit tests as well.
 
+## Ember build
+Ember bundles all js and css and names it after the project, e.g. fyb.js.
+## Broccoli
+Broccoli is the build tool, its config lives in **Brocfile.js**.
+To include a dependency, either,
+1. Explicitly import the needed dependency via brocfile.js
+1.1 add (and fetch) the required dependency: client-side dependencies go in bower.json (npm is used for server-side).
+ `bower install --save bootstrap` (the --save switch fetches/installs the dependency, copies it into /myapp/bower_components and also adds it to bower.json).  Bower expects the pwd to contain the bower.json file for the update.
+`Note`, the bootstrap css ended up at path /Users/joe/bgas/emberjs/fyb_gui/bower_components/bootstrap/dist/css.
+1.2 add entry to Brocfile.js.   E.g. app.import('bower_components/path/to/some/css');
+1.3 server needs restart.
+1.4 then edit the template markup.
+2. Use an ember add-on
+2.1 Ember addons are npm packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command worked.
+
+
+
