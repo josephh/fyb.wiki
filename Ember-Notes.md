@@ -23,5 +23,6 @@ To include a dependency, either,
     - server needs restart (i.e. `ember serve`)
     - then edit the template markup
 1. Use an ember add-on
-    - Ember addons are npm packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
-
+    - Ember addons are **npm** packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
+    - Using the example of Bootstrap, install the add-on via npm, e.g. `npm install --save-dev ember-cli-bootstrap`. This will add an entry to the package.json build file.
+    - Use the generator, e.g. `ember generate ember-cli-bootstrap`.  This adds entries to the bower.json file.
