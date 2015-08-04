@@ -26,7 +26,7 @@ To include a dependency, either,
 ```html
  "Cannot call 'compile' without the template compiler loaded"
 ```
-1. Get Bootstrap by 
+1. **Include Bootstrap by**
     - adding the asset into the bower front end dependencies, e.g. `bower install bootstrap --save
     - before then editing ember-cli-build.js toadd `app.import('bower_components/bootstrap/dist/css/bootstrap.css');
 ### Ember addons are **npm** packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
