@@ -25,7 +25,7 @@ To include a dependency, either,
 1. ~~Use an ember add-on~~ **The ember-cli-bootstrap add-on didn't work.  It produces error messages (seen with the ember inspector browser plugin) such as**
 ```html
  "Cannot call 'compile' without the template compiler loaded" 
-``` 
+ 
     - Ember addons are **npm** packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
     - Using the example of Bootstrap, install the add-on via npm, e.g. `npm install --save-dev ember-cli-bootstrap`. This will add an entry to the package.json build file.
     - Use the generator, e.g. `ember generate ember-cli-bootstrap`.  This adds entries to the bower.json file.
