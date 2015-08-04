@@ -11,18 +11,21 @@ Ember CLI uses esperanto which allows us to use the module definition syntax of 
 
 ## Ember build
 Ember bundles all js and css and names it after the project, e.g. fyb.js.
-## Broccoli
-Broccoli is the build tool, its config lives in **Brocfile.js**.
+## ~~Broccoli~~ **ember-cli-build.js** 
+~~Broccoli is the build tool, its config lives in Brocfile.js~~
 
 To include a dependency, either,
 
-1. Explicitly import the needed dependency via brocfile.js
+1. ~~Explicitly import the needed dependency via brocfile.js~~
     - add (and fetch) the required dependency: client-side dependencies go in bower.json (npm is used for server-side).
     - `bower install --save bootstrap` (the --save switch fetches/installs the dependency, copies it into /myapp/bower_components and also adds it to bower.json).  Bower expects the pwd to contain the bower.json file for the update.  `Note`, the bootstrap css ended up at path `/Users/joe/bgas/emberjs/fyb_gui/bower_components/bootstrap/dist/css.`
     - add entry to Brocfile.js.   E.g. app.import('bower_components/path/to/some/css');
     - server needs restart (i.e. `ember serve`)
     - then edit the template markup
-1. Use an ember add-on
+1. ~~Use an ember add-on~~ **The ember-cli-bootstrap add-on didn't work.  It produces error messages (seen with the ember inspector browser plugin) such as**
+```html
+ "Cannot call 'compile' without the template compiler loaded" 
+``` 
     - Ember addons are **npm** packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
     - Using the example of Bootstrap, install the add-on via npm, e.g. `npm install --save-dev ember-cli-bootstrap`. This will add an entry to the package.json build file.
     - Use the generator, e.g. `ember generate ember-cli-bootstrap`.  This adds entries to the bower.json file.
