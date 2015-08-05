@@ -9,8 +9,8 @@ Get the ember-cli (the 'EDK'!) installed:
 1. Get Node.js
 2. Install the ember-cli tool: `npm install -g ember-cli`
 
-### Creating the app
-1. Start a new application: `ember new myapp`
+### Create a new app
+1. Generate skeleton for a new application: `ember new myapp`
 2. Create a controller (_wired up_ by a route): `ember generate controller mycontroller`.  This will create unit tests as well.
 
 ## Ember build
