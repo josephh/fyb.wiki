@@ -14,7 +14,7 @@ Get the ember-cli (the 'EDK'!) installed:
 2. Create a controller (_wired up_ by a route): `ember generate controller mycontroller`.  This will create unit tests as well.
 
 ## Ember build
-Ember bundles all js and css and names it after the project, e.g. fyb.js.
+Ember bundles all js and css and names it after the project, e.g. fyb.js.  Vendor.js and vendor.css bundle up 3rd party scripts and style sheets.
 ## ~~Broccoli~~ **ember-cli-build.js** 
 ~~Broccoli is the build tool, its config lives in Brocfile.js~~
 
