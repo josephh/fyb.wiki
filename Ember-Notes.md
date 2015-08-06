@@ -34,3 +34,20 @@ To include a dependency, either,
     - adding the asset into the bower front end dependencies, e.g. `bower install bootstrap --save
     - before then editing ember-cli-build.js toadd `app.import('bower_components/bootstrap/dist/css/bootstrap.css');
 ### Ember addons are **npm** packages that, when installed, create an Ember CLI generator. Generators can then be run by ember generate <name>.  That's how the (ember generate controller...) command works.
+
+## Routes
+Routes are defined in **app/router.js**  Router.js references (via the module spec) **config/environment.js**, which has a `locationType` property.  `locationType` may be" `history`, `hash`, `none` and `auto`.  These different types drive how the current route will be used by browser navigation.  `history` uses history.pushState and replaceState etc.  `hash` uses the hashchange event in the browser and the '#' part of a URL.  `none` does nothing and is useful for testing as well as updating a URL during user interaction with an app is unwanted.  `auto` tries the strategies in order to see if the browser supports them: history, hash, then none. 
+
+### Generate a route
+```js
+ember generate route cars
+ ``` 
+Running the route command (and invoking an ember add-on) will result in 
+1. Entries in the Router.map(...) function in **router.js**.
+1. A new empty route module for each route.
+1. A new template for each route.
+ 
+### How the router works
+1. The router starts by entering the application template first (in our case currently application.hbs).  The application route is therefore the appropriate place to put application-wide logic, such as choice of language, or loading site wide common data. 
+1. A subroute renders its content into the main outlet defined by their parent template.
+1. The **link-to** helper is the way ember controls routing.
