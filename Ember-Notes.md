@@ -51,3 +51,24 @@ Running the route command (and invoking an ember add-on) will result in
 1. The router starts by entering the application template first (in our case currently application.hbs).  The application route is therefore the appropriate place to put application-wide logic, such as choice of language, or loading site wide common data. 
 1. A subroute renders its content into the main outlet defined by their parent template.
 1. The **link-to** helper is the way ember controls routing.
+
+The route (which extends the Ember.Route class) has a single function called model. When the router enters that route, it calls this model function and its return value gets set as the model property of the corresponding controller (this happens behind the scenes).
+
+## Nested Routes
+Routes can be served through any combination of tree-walking, given the nesting of routes in a route script.  
+A dynamic route is created using the ember add-on and including a ':' option, e.g. `ember generate route entry --type=resource --path=':slug'` 
+
+When a route is defined with a function as its second argument, an implicit index route is generated below it (for example, bands.index above) which gets activated when the user navigates to the path of the route. (/bands).
+### Routing Mechanics
+1. implicit application route is entered
+1. Ember.Route object has one method `model`. On entering a route the model method is called, e.g. 
+```js
+// app/routes/bands.js
+export default Ember.Route.extend({ model: function() {
+return bands;
+}
+});
+```
+1. dynamic route element gets passed as a parameter to the Route object's (overridden) model function
+1. the Route object's modelFor('routeName') method allows a previously used route's model to be looked up from the map and used.
+1. To use a dynamic part of the url (a slug) we need to define the property and behaviour that models the dynamic value - by adding a property and a slug method that uses that property, to the object extending Ember.Object.  We then specify that the property is a computed property by calling the method '.property(~dependent keys~)' on that slug method.  If the value poitned to by a dependent key changes, the CP is considered stale and so subsequent calls to the function that .(property) is a method of (since functions are objects) is run again.
