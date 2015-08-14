@@ -13,7 +13,7 @@ Running the route command (and invoking an ember add-on) will result in
 1. A new template for each route.
  
 ### How the router works
-1. The router starts by entering the application template first (in our case the handlebars file **application.hbs**).  As such, the application route is the appropriate place to put application-wide logic, such as choice of language, or loading site wide common data. 
+1. All routes are children of the application route, and consequently the application template (in our case the handlebars file **application.hbs**) defines where dynamic content can be rendered and only specifies markup that is the same, at least structurally, across the whole application.  As such, the application route is the appropriate place to put application-wide logic, such as choice of language, or loading site wide common data. 
 1. A **subroute** renders its content into the main outlet defined by their parent template.
 1. The **link-to** helper is the way ember controls routing in templates.
 
