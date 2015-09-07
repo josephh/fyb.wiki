@@ -13,6 +13,5 @@ export default Ember.Component.extend({
  item: null,
  setAction: ''
 });
-The classNames array property is an example of a concatenated property.  The values supplied in this component will be added to the class names already present in the superclass Ember.Component (and in Ember.Component's superclass, Ember.View).
-
 ```
+The classNames array property is an example of a concatenated property.  The values supplied in this component will be added to the class names already present in the superclass Ember.Component (and in Ember.Component's superclass, Ember.View).
