@@ -1,1 +1,2 @@
 Are modular and reusable; things like configuration must be part of initialisation, including specifying the name of actions that should be invoked on use of the component.
+A generator is available in ember-cli for use, e.g. `ember generate component star-rating`.
