@@ -15,3 +15,5 @@ When an event fires (e.g. a user clicks on a button on the web page) the action 
 1. first on the corresponding controller, 
 1. then on the current route,
 1. and finally bubble up the active routes, ending in the application route. 
+
+Action handlers reside in an actions hash and the name of the method has to match the name used in the template. 
