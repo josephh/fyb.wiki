@@ -1,0 +1,1 @@
+Are modular and reusable; things like configuration must be part of initialisation, including specifying the name of actions that should be invoked on use of the component.
