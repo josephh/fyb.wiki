@@ -11,6 +11,7 @@ then the template will create a text field whose value is bound to properties de
 
 ## Action Handlers
 When an event fires (e.g. a user clicks on a button on the web page) the action will be triggered,
+
 1. first on the corresponding controller, 
 1. then on the current route,
 1. and finally bubble up the active routes, ending in the application route. 
