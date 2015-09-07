@@ -8,3 +8,9 @@ value=name}}
     </div>
 ```
 then the template will create a text field whose value is bound to properties defined in the controller.  In the above example *value=name* specifies that it is the *name* property, that is to be used (for a two-way binding).  
+
+## Action Handlers
+When an event fires (e.g. a user clicks on a button on the web page) the action will be triggered,
+1. first on the corresponding controller, 
+1. then on the current route,
+1. and finally bubble up the active routes, ending in the application route. 
