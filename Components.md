@@ -28,4 +28,27 @@ star:glyphicon-star-empty"}}
 ```
 By convention, a `star-rating` used in a template will be looked up as component:star-rating. Having the code of the component in app/components/star-rating.js creates a module that will be found by that name, so no further wiring up is necessary. Component names *must* have a dash in their name to prevent possible future clashes with HTML tag names.
 
-It is also important to know that passed-in values that are unquoted will establish a binding between the property from the context and the property of the component. Above, the rating of the component is assigned song.rating (which is the rating of the song) and a two-way binding is created between the two.  
+It is also important to know that passed-in values that are unquoted will establish a binding between the property from the context and the property of the component. Above, the rating of the component is assigned song.rating (which is the rating of the song) and a two-way binding is created between the two. 
+
+In Ember templates, only properties can be rendered; results of function calls can not. In the preceding chapters, we rendered
+properties of the model objects backing the templates, like the name of the band, or the title of the song.
+e.g.
+
+stars: function() {
+ ...
+ return fullStars.concat(emptyStars);
+  }.property('rating', 'maxRating')
+  ...
+
+## Actions (don't use the controller!)
+An action launched from inside a component acts differently: it looks up that action on the component itself, instead of the "controller, then current route, then active routes" path we saw in the previous chapter.
+To avoid limiting a component's reusability, rather than handling an action in the component itself, and, for example, using property names directly, we instead send the information to the application, so that it can process the event as it sees fit.
+```js
+...
+}  
+ }
+  actions: {
+  set: function(newRating) { this.sendAction('setAction', {
+    item: this.get('item'),
+    rating: newRating
+  });```   
