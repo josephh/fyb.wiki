@@ -2,7 +2,6 @@
 
 ### Fresh Water
 Alewife
-
 Alligator Gar
 American Eel
 American Salmon
@@ -75,70 +74,70 @@ Yellow Perch
 
 
 ### Salt Water
-Albacore
-Alewife
-Amberjack
-American Eel
-American Shad
-Arctic Char
-Atlantic Bonito
-Atlantic Cod
-Atlantic Mackerel
-Atlantic Salmon
-Atlantic Sturgeon
-Black Drum
-Black Sea Bass
-Blackfish
-Blue Marlin
-Blue Shark
-Bluefin Tuna
-Bluefish
-Bonefish
-Bull Shark
-Catfish
-Cunner
-Cusk
-Dogshark
-Dolly Varden
-Dolphin Fish
-Great White Shark
-Grouper
-Haddock
-Hake
-Halibut
-Hickory Shad
-King Mackerel
-Little Tunny
-Lobster
-Mako Shark
-Monkfish
-Other
-Oyster Toadfish
-Pollock
-Pompano
-Red Drum
-Red Snapper
-Sailfish
-Salmon
-Sand Trout
-Sandbar (Brown) Shark
-Scup (Porgy)
-Sheepshead
-Shortnose Sturgeon
-Snook
-Spanish Mackerel
-Spot
-Spotted Seatrout
-Striped Bass
-Summer Flounder (Fluke)
-Swordfish
-Tarpon
-Thresher Shark
-Tommy Cod
-Turbot
-Walu
-Weakfish
-White Marlin
-Winter Flounder
-Winter Skate
+Albacore    
+Alewife    
+Amberjack    
+American Eel    
+American Shad    
+Arctic Char    
+Atlantic Bonito    
+Atlantic Cod    
+Atlantic Mackerel    
+Atlantic Salmon    
+Atlantic Sturgeon    
+Black Drum    
+Black Sea Bass    
+Blackfish    
+Blue Marlin    
+Blue Shark    
+Bluefin Tuna    
+Bluefish    
+Bonefish    
+Bull Shark    
+Catfish    
+Cunner    
+Cusk    
+Dogshark    
+Dolly Varden    
+Dolphin Fish    
+Great White Shark    
+Grouper    
+Haddock    
+Hake    
+Halibut    
+Hickory Shad    
+King Mackerel    
+Little Tunny    
+Lobster    
+Mako Shark    
+Monkfish    
+Other    
+Oyster Toadfish    
+Pollock    
+Pompano    
+Red Drum    
+Red Snapper    
+Sailfish    
+Salmon    
+Sand Trout    
+Sandbar (Brown) Shark    
+Scup (Porgy)    
+Sheepshead    
+Shortnose Sturgeon    
+Snook    
+Spanish Mackerel    
+Spot    
+Spotted Seatrout    
+Striped Bass    
+Summer Flounder (Fluke)    
+Swordfish    
+Tarpon    
+Thresher Shark    
+Tommy Cod    
+Turbot    
+Walu    
+Weakfish    
+White Marlin    
+Winter Flounder    
+Winter Skate    
 Yellowfin Tuna
