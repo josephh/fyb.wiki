@@ -1,77 +1,76 @@
 ## Fish
 
 ### Fresh Water
-Alewife
-Alligator Gar
-American Eel
-American Salmon
-American Shad
-Apache Trout
-Arctic Char
-Atlantic Salmon
-Atlantic Sturgeon
-Blue Catfish
-Bluegill
-Bowfin
-Brook Trout
-Brown Bullhead
-Brown Trout
-Bullhead Catfish
-Burbot
-Calico Bass(Black Crappie)
-Calico Bass(White Crappie)
-Catfish
-Chain Pickerel
-Channel Catfish
-Common Carp
-Creek Chubsucker
-Dolly Varden
-Fallfish
-Flathead Catfish
-Freshwater Drum
-Golden Shiner
-Grayling
-Green Sunfish
-Guadalupe Bass
-King Salmon
-Kokanee
-Lake Chub
-Lake Sturgeon
-Lake Trout
-Largemouth Bass
-Leather Carp
-Longnose Sucker
-Mirror Carp
-Muskellunge
-Northern Pike
-Other
-Pumpkinseed
-Rainbow Smelt
-Rainbow Trout
-Redfin Pickerel
-Rio Grande Perch
-Rock Bass
-Salmon
-Shortnose Sturgeon
-Smallmouth Bass
-Splake
-Spotted Bass
-Spotted Seatrout
-Steelhead
-Striped Bass Hybrid
-Sucker
-Sunfish
-Tiger Muskellunge
-Tiger Trout
-Trout
-Walleye
-White Bass
-White Catfish
-White Perch
-White Sucker
-Yellow Bullhead
-Yellow Perch
-
+Alewife        
+Alligator Gar    
+American Eel    
+American Salmon    
+American Shad    
+Apache Trout    
+Arctic Char    
+Atlantic Salmon    
+Atlantic Sturgeon    
+Blue Catfish    
+Bluegill    
+Bowfin    
+Brook Trout    
+Brown Bullhead    
+Brown Trout    
+Bullhead Catfish    
+Burbot    
+Calico Bass(Black Crappie)    
+Calico Bass(White Crappie)    
+Catfish    
+Chain Pickerel    
+Channel Catfish    
+Common Carp    
+Creek Chubsucker    
+Dolly Varden    
+Fallfish    
+Flathead Catfish    
+Freshwater Drum    
+Golden Shiner    
+Grayling    
+Green Sunfish    
+Guadalupe Bass    
+King Salmon    
+Kokanee    
+Lake Chub    
+Lake Sturgeon    
+Lake Trout    
+Largemouth Bass    
+Leather Carp    
+Longnose Sucker    
+Mirror Carp    
+Muskellunge    
+Northern Pike    
+Other    
+Pumpkinseed    
+Rainbow Smelt    
+Rainbow Trout    
+Redfin Pickerel    
+Rio Grande Perch    
+Rock Bass    
+Salmon    
+Shortnose Sturgeon    
+Smallmouth Bass    
+Splake    
+Spotted Bass    
+Spotted Seatrout    
+Steelhead    
+Striped Bass Hybrid    
+Sucker    
+Sunfish    
+Tiger Muskellunge    
+Tiger Trout    
+Trout    
+Walleye    
+White Bass    
+White Catfish    
+White Perch    
+White Sucker    
+Yellow Bullhead    
+Yellow Perch    
 
 ### Salt Water
 Albacore    
