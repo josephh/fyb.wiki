@@ -2,6 +2,7 @@
 
 ### Fresh Water
 Alewife
+
 Alligator Gar
 American Eel
 American Salmon
@@ -71,6 +72,7 @@ White Perch
 White Sucker
 Yellow Bullhead
 Yellow Perch
+
 
 ### Salt Water
 Albacore
